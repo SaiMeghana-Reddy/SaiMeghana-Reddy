@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm SaiMeghana 👋
 
-<!--
-**SaiMeghana-Reddy/SaiMeghana-Reddy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Student | Aspiring Data Analyst | ML Enthusiast
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+* 🌱 Currently learning: Machine Learning & Data Analysis
+* 💻 Building real-world projects step by step
+* 🧠 Curious about how data can solve real problems
+
+---
+
+## 🛠️ Skills
+
+* Python
+* Pandas, NumPy
+* Scikit-learn
+* Power BI
+* HTML, CSS, JavaScript
+
+---
+
+## 📂 Projects
+
+* 🤰 PregCare – A safe space for pregnancy guidance & support
+* 📊 Height-Weight Prediction using Linear Regression
+* 📈 Sales Dashboard (Power BI)
+
+---
+
+## 📫 Connect with Me
+
+* LinkedIn: https://www.linkedin.com/in/saimeghanapadala
+* Email: saimeghanareddy1075@gmail.com
+
+---
+
+✨ *Learning. Building. Growing every day.*
